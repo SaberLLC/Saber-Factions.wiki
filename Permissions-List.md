@@ -1,7 +1,7 @@
 ## Factions Permissions Kits
 |     Kit    |                                  Abilities                                 |         Permission(s)         |
 |:----------:|:--------------------------------------------------------------------------:|:-----------------------------:|
-| Admin         | All factions permissions to handle anything inside of SavageFactions             | `factions.kit.admin` OR `factions.*` |
+| Admin         | All factions permissions to handle anything inside of SaberFactions             | `factions.kit.admin` OR `factions.*` |
 | \(Full\)Mod   | All factions permissions **except** configuration modification/persistance       | `factions.kit.mod`                   |
 | HalfMod       | Claiming, Bypassing, Kicking and factions ChatSpy for ANY faction                | `factions.kit.halfmod`               |
 | FullPlayer    | Regular factions player without some enhanced feature permissions                | `factions.kit.fullplayer`            |
