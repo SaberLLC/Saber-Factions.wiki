@@ -1,7 +1,7 @@
 # Saber Factions
 
 ## What is Saber Factions?
-Saber Factions is a highly modeled based fork from our own SavageFactions, that enhances the player experience and takes it to the next level with both premium and(or) exotic features.
+Saber Factions is a highly modeled based fork fromSavageFactions, that enhances the player experience and takes it to the next level with both premium and(or) exotic features.
 
 ## Whats unique about it?
 Below is a list of SaberFactions current features and whats to come!
