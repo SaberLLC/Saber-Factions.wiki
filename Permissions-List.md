@@ -16,113 +16,135 @@
 ```
 factions.kit.admin:
   description: All faction permissions.
-    factions.kit.mod
-    factions.config
-    factions.lock
-    factions.reload
-    factions.save
-    factions.modifypower
-    factions.ahome
-    factions.setmaxvaults
+  children:
+    factions.reserve: true
+    factions.kit.mod: true
+    factions.config: true
+    factions.convert: true
+    factions.lock: true
+    factions.reload: true
+    factions.save: true
+    factions.modifypower: true
+    factions.ahome: true
+    factions.setmaxvaults: true
+    factions.convertconfig: true
 factions.*:
   description: This is just an alias for factions.kit.admin
-    factions.kit.admin
+  children:
+    factions.convertconfig: true
+    factions.kit.admin: true
 ```
 
 ```
 factions.kit.mod:
   description: All faction permissions but configuration and persistance.
-    factions.kit.halfmod
-    factions.disband.any
-    factions.setpeaceful
-    factions.setpermanent
-    factions.setpermanentpower
-    factions.powerboost
-    factions.sethome.any
-    factions.money.*
-    factions.join.any
-    factions.join.others
-    factions.admin.any
-    factions.mod.any
+  children:
+    factions.kit.halfmod: true
+    factions.disband.any: true
+    factions.setpeaceful: true
+    factions.setpermanent: true
+    factions.setpermanentpower: true
+    factions.powerboost: true
+    factions.sethome.any: true
+    factions.money.*: true
+    factions.join.any: true
+    factions.join.others: true
+    factions.admin.any: true
+    factions.mod.any: true
 ```
 
 ```
 factions.kit.halfmod:
   description: Zones, bypassing, kicking, and chatspy
-    factions.kit.fullplayer
-    factions.managesafezone
-    factions.managewarzone
-    factions.bypass
-    factions.kick.any
-    factions.ownershipbypass
-    factions.chatspy
-    factions.show.bypassexempt
+  children:
+    factions.kit.fullplayer: true
+    factions.managesafezone: true
+    factions.managewarzone: true
+    factions.bypass: true
+    factions.kick.any: true
+    factions.ownershipbypass: true
+    factions.chatspy: true
+    factions.show.bypassexempt: true
 ```
 
 ```
 factions.kit.fullplayer:
+  default: true
   description: Can also create new factions and use title colors.
-    factions.kit.halfplayer
-    factions.create
-    factions.title.color
+  children:
+    factions.kit.halfplayer: true
+    factions.create: true
+    factions.title.color: true
 ```
 
 ```
 factions.kit.halfplayer:
   description: Can do all but create factions.
-    factions.admin
-    factions.autoclaim
-    factions.promote
-    factions.chat
-    factions.claim
-    factions.claim.line
-    factions.claim.radius
-    factions.deinvite
-    factions.description
-    factions.disband
-    factions.help
-    factions.home
-    factions.invite
-    factions.join
-    factions.kick
-    factions.leave
-    factions.list
-    factions.map
-    factions.mod
-    factions.money.kit.standard
-    factions.noboom
-    factions.open
-    factions.owner
-    factions.ownerlist
-    factions.power
-    factions.power.any
-    factions.relation
-    factions.sethome
-    factions.show
-    factions.stuck
-    factions.tag
-    factions.title
-    factions.version
-    factions.unclaim
-    factions.unclaimall
-    factions.scoreboard
-    factions.showinvites
-    factions.seechunk
-    factions.monitorlogins
-    factions.top
-    factions.togglealliancechat
-    factions.vault
-    factions.mapheight
-    factions.ban
-    factions.fly
-    factions.tnt
-    factions.tntfill
-    factions.checkpoint
-    factions.rules
-    factions.setwarp
-    factions.banner
-    factions.vault
-    factions.getvault
+  children:
+    factions.audit: true
+    factions.drain: true
+    factions.wild: true
+    factions.missions: true
+    factions.tntfill: true
+    factions.shop: true
+    factions.permissions: true
+    factions.setdiscord: true
+    factions.discord: true
+    factions.paypal: true
+    factions.setpaypal: true
+    factions.admin: true
+    factions.autoclaim: true
+    factions.promote: true
+    factions.chat: true
+    factions.claim: true
+    factions.claim.line: true
+    factions.claim.radius: true
+    factions.deinvite: true
+    factions.description: true
+    factions.disband: true
+    factions.help: true
+    factions.home: true
+    factions.invite: true
+    factions.join: true
+    factions.kick: true
+    factions.leave: true
+    factions.list: true
+    factions.map: true
+    factions.mod: true
+    factions.money.kit.standard: true
+    factions.noboom: true
+    factions.open: true
+    factions.owner: true
+    factions.ownerlist: true
+    factions.power: true
+    factions.power.any: true
+    factions.relation: true
+    factions.sethome: true
+    factions.show: true
+    factions.stuck: true
+    factions.tag: true
+    factions.toggletitles: true
+    factions.title: true
+    factions.version: true
+    factions.unclaim: true
+    factions.unclaimall: true
+    factions.scoreboard: true
+    factions.showinvites: true
+    factions.seechunk: true
+    factions.monitorlogins: true
+    factions.top: true
+    factions.togglealliancechat: true
+    factions.mapheight: true
+    factions.ban: true
+    factions.fly: true
+    factions.tnt: true
+    factions.checkpoint: true
+    factions.rules: true
+    factions.setwarp: true
+    factions.warp: true
+    factions.banner: true
+    factions.vault: true
+    factions.getvault: true
 ```
 
 ### Economy Permission Kits
@@ -257,23 +279,36 @@ factions.money.*:
 <details><summary>Raw permission list for copy-paste</summary>
 
 ```
+factions.check
 factions.admin
 factions.admin.any
+factions.setstrikes
+factions.spam
+factions.viewchest
+factions.grace
+factions.invsee
+factions.missions
+factions.alts
 factions.announce
 factions.autoclaim
 factions.bypass
+factions.lookup
 factions.chat
 factions.chatspy
 factions.claim
 factions.claim.radius
 factions.config
+factions.convert
 factions.create
 factions.deinvite
+factions.setdiscord
+factions.discord
 factions.description
 factions.disband
 factions.disband.any
 factions.help
 factions.home
+factions.homes.bypass
 factions.invite
 factions.join
 factions.join.any
@@ -283,12 +318,28 @@ factions.kick.any
 factions.leave
 factions.list
 factions.lock
+factions.lockspawners
 factions.managesafezone
 factions.managewarzone
 factions.map
 factions.mod
 factions.mod.any
 factions.money.balance
+factions.money.balance.any
+factions.money.deposit
+factions.money.withdraw
+factions.money.withdraw.any
+factions.money.f2f
+factions.money.f2p
+factions.money.p2f
+factions.money.balance
+factions.money.balance.any
+factions.money.deposit
+factions.money.withdraw
+factions.money.f2f
+factions.money.f2p
+factions.money.p2f
+factions.money.kit.standard
 factions.money.balance.any
 factions.money.deposit
 factions.money.withdraw
@@ -305,6 +356,7 @@ factions.setpeaceful
 factions.setpermanent
 factions.setpermanentpower
 factions.stuck
+factions.setpaypal
 factions.power
 factions.power.any
 factions.powerboost
@@ -344,18 +396,19 @@ factions.checkpoint
 factions.tnt
 factions.near
 factions.upgrades
-factions.freecam
 factions.getvault
 factions.coleader
 factions.tpbanner
 factions.banner
 factions.killholos
 factions.stealth
+factions.focus
 factions.coords
 factions.chest
+factions.claimat
 factions.paypal.viewall
 factions.paypal
-factions.claimat
+factions.showclaims
 ```
 
 </details>
